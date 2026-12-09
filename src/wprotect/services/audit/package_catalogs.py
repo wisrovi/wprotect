@@ -1,0 +1,62 @@
+"""Curated external runtime and development-only Python package catalogs."""
+
+EXTERNAL_NEVER_COMPILE: frozenset[str] = frozenset(
+    {
+        "torch",
+        "torchvision",
+        "ultralytics",
+        "transformers",
+        "onnxruntime",
+        "insightface",
+        "numpy",
+        "cv2",
+        "opencv_python",
+        "opencv_python_headless",
+        "pymilvus",
+        "psycopg2",
+        "sqlalchemy",
+        "tensorflow",
+        "tf_keras",
+        "deepface",
+        "mediapipe",
+        "h5py",
+        "safetensors",
+        "fastapi",
+        "uvicorn",
+        "starlette",
+        "pydantic",
+        "gradio",
+        "httpx",
+        "requests",
+        "wpipe",
+        "wdecorators",
+        "wpostgresql",
+        "wmilvus",
+        "wredis",
+        "wkafka",
+        "wsqlite",
+        "wmongo",
+        "wmariadb",
+        "wmysql",
+        "wsnowflake",
+        "wclickhouse",
+        "wtinydb",
+        "wprotect",
+    }
+)
+
+DEV_ONLY_PACKAGES: frozenset[str] = frozenset(
+    {
+        "pytest",
+        "pytest-cov",
+        "pytest_cov",
+        "mypy",
+        "pylint",
+        "black",
+        "isort",
+        "ruff",
+        "bandit",
+        "interrogate",
+        "pre-commit",
+    }
+)
