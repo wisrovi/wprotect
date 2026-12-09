@@ -10,7 +10,7 @@ from wprotect.exceptions import (
     WProtectError,
 )
 
-__version__: str = "1.0.0"
+__version__: str = "1.0.2"
 
 __all__ = [
     "IntegrityTamperError",
