@@ -1,0 +1,17 @@
+[MAIN]
+extension-pkg-allow-list=cryptography
+py-version=3.11
+
+[FORMAT]
+max-line-length=100
+
+[BASIC]
+good-names=i,j,k,fd,fn,fp,db,id,iv,op
+
+[DESIGN]
+max-args=8
+max-attributes=12
+max-locals=18
+max-returns=6
+max-branches=12
+min-public-methods=1
